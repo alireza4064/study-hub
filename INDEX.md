@@ -15,6 +15,7 @@
 | **`005`** | **بازده‌های اَبَرخطی (Superlinear Returns)**<br><sub>Superlinear Returns</sub> | Paul Graham | `بیزینس` `کسب درآمد` `رشد نمایی` `مسیر شغلی` `مدل ذهنی` | 🟢 آماده مطالعه | [📄 ترجمه کامل](./articles/005-superlinear-returns.md)<br>[🎯 پلن اجرایی](./plans/005-superlinear-returns-plan.md) |
 | **`006`** | **اول قیمت را تعیین کن، بعد محصول را بساز. تمام!**<br><sub>It’s Price Before Product. Period.</sub> | Madhavan Ramanujam | `بیزینس` `قیمت‌گذاری` `استراتژی محصول` `کسب درآمد` | 🟢 آماده مطالعه | [📄 ترجمه کامل](./articles/006-its-price-before-product-period.md)<br>[🎯 پلن اجرایی](./plans/006-price-before-product-plan.md) |
 | **`007`** | **تفکر مرتبه دوم: ابزاری که آدم‌های هوشمند با آن از بقیه جلو می‌افتند**<br><sub>Second-Order Thinking: What Smart People Use to Outperform</sub> | Shane Parrish | `مهارت زندگی` `تصمیم‌گیری` `مدل ذهنی` `استراتژی` | 🟢 آماده مطالعه | [📄 ترجمه کامل](./articles/007-second-order-thinking.md)<br>[🎯 پلن اجرایی](./plans/007-second-order-thinking-plan.md) |
+| **`008`** | **خطر واگذاری «ترکیب و جمع‌بندی پژوهش UX» به هوش مصنوعی**<br><sub>The danger of delegating UX research synthesis to AI</sub> | Minh N. Ly | `UX Research` `هوش مصنوعی` `دیزاین محصول` `استراتژی محصول` | 🟢 آماده مطالعه | [📄 ترجمه کامل](./articles/008-the-danger-of-delegating-ux-research-synthesis-to-ai.md)<br>[🎯 پلن اجرایی](./plans/008-ai-ux-research-synthesis-plan.md) |
 
 ---
 

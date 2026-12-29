@@ -79,6 +79,17 @@
       "status": "ready",
       "articlePath": "./articles/007-second-order-thinking.md",
       "planPath": "./plans/007-second-order-thinking-plan.md"
+    },
+    {
+      "id": "008",
+      "title": "خطر واگذاری «ترکیب و جمع‌بندی پژوهش UX» به هوش مصنوعی",
+      "englishTitle": "The danger of delegating UX research synthesis to AI",
+      "author": "Minh N. Ly",
+      "readTime": "۱۳ دقیقه",
+      "tags": ["UX Research", "هوش مصنوعی", "دیزاین محصول", "استراتژی محصول"],
+      "status": "ready",
+      "articlePath": "./articles/008-the-danger-of-delegating-ux-research-synthesis-to-ai.md",
+      "planPath": "./plans/008-ai-ux-research-synthesis-plan.md"
     }
   ]
 }
