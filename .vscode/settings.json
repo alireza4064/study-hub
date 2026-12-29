@@ -1,0 +1,11 @@
+{
+  "markdown.preview.fontSize": 18,
+  "markdown.preview.lineHeight": 1.95,
+  "markdown.preview.fontFamily": "'Vazirmatn', 'IRANSansX', 'Segoe UI', Tahoma, sans-serif",
+  "markdown.styles": [
+    ".vscode/markdown-rtl.css"
+  ],
+  "editor.fontSize": 16,
+  "editor.lineHeight": 1.85,
+  "editor.wordWrap": "on"
+}

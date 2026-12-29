@@ -1,0 +1,51 @@
+{
+  "title": "Study Hub — هاب مطالعاتی شخصی",
+  "subtitle": "ترجمه مقالات برگزیده، بانک نکات طلایی و پلن‌های اجرایی",
+  "insightsPath": "./notes/key-insights.md",
+  "articles": [
+    {
+      "id": "001",
+      "title": "طراحان در سال ۲۰۲۷ چه باید بکنند؟",
+      "englishTitle": "What Designers Should Do in 2027",
+      "author": "Julian Oczkowski",
+      "readTime": "۱۰ دقیقه",
+      "tags": ["دیزاین", "هوش مصنوعی", "مسیر شغلی", "بیزینس"],
+      "status": "ready",
+      "articlePath": "./articles/001-what-designers-should-do-in-2027.md",
+      "planPath": "./plans/001-design-2027-action-plan.md"
+    },
+    {
+      "id": "002",
+      "title": "پایانِ رابط کاربری، آغازِ دیزاین است",
+      "englishTitle": "The end of the interface is the beginning of design",
+      "author": "Patrizia Bertini",
+      "readTime": "۸ دقیقه",
+      "tags": ["دیزاین", "AX", "هستی‌شناسی", "DesignOps", "هوش مصنوعی"],
+      "status": "ready",
+      "articlePath": "./articles/002-the-end-of-the-interface-is-the-beginning-of-design.md",
+      "planPath": "./plans/002-from-ui-to-ontology-plan.md"
+    },
+    {
+      "id": "003",
+      "title": "۸ ترند تبلیغاتی از دلِ بهترین کمپین‌های سال ۲۰۲۶",
+      "englishTitle": "8 Advertising Trends From 2026’s Best Campaigns",
+      "author": "John Kovacevich",
+      "readTime": "۱۶ دقیقه",
+      "tags": ["تبلیغات", "برندینگ", "خلاقیت", "مارکتینگ", "هوش مصنوعی"],
+      "status": "ready",
+      "articlePath": "./articles/003-8-advertising-trends-from-2026s-best-campaigns.md",
+      "planPath": "./plans/003-2026-advertising-trends-plan.md"
+    },
+    {
+      "id": "004",
+      "title": "فرصت‌های شغلی دیزاین ۲۲٪ کاهش یافته است؛ طراحان محصول چگونه در ۲۰۲۷ دوام می‌آورند؟",
+      "englishTitle": "Design Jobs Are Down 22%. How Product Designers Survive 2027.",
+      "author": "Sandro Ieva",
+      "readTime": "۷ دقیقه",
+      "tags": ["دیزاین محصول", "UX", "بازار کار", "هوش مصنوعی", "مسیر شغلی"],
+      "status": "ready",
+      "articlePath": "./articles/004-design-jobs-are-down-22-how-product-designers-survive-2027.md",
+      "planPath": "./plans/004-survive-2027-product-design-plan.md"
+    }
+  ]
+}
