@@ -46,6 +46,39 @@
       "status": "ready",
       "articlePath": "./articles/004-design-jobs-are-down-22-how-product-designers-survive-2027.md",
       "planPath": "./plans/004-survive-2027-product-design-plan.md"
+    },
+    {
+      "id": "005",
+      "title": "بازده‌های اَبَرخطی (Superlinear Returns)",
+      "englishTitle": "Superlinear Returns",
+      "author": "Paul Graham",
+      "readTime": "۱۲ دقیقه",
+      "tags": ["بیزینس", "کسب درآمد", "رشد نمایی", "مسیر شغلی", "مدل ذهنی"],
+      "status": "ready",
+      "articlePath": "./articles/005-superlinear-returns.md",
+      "planPath": "./plans/005-superlinear-returns-plan.md"
+    },
+    {
+      "id": "006",
+      "title": "اول قیمت را تعیین کن، بعد محصول را بساز. تمام!",
+      "englishTitle": "It’s Price Before Product. Period.",
+      "author": "Madhavan Ramanujam",
+      "readTime": "۱۲ دقیقه",
+      "tags": ["بیزینس", "قیمت‌گذاری", "استراتژی محصول", "کسب درآمد"],
+      "status": "ready",
+      "articlePath": "./articles/006-its-price-before-product-period.md",
+      "planPath": "./plans/006-price-before-product-plan.md"
+    },
+    {
+      "id": "007",
+      "title": "تفکر مرتبه دوم: ابزاری که آدم‌های هوشمند با آن از بقیه جلو می‌افتند",
+      "englishTitle": "Second-Order Thinking: What Smart People Use to Outperform",
+      "author": "Shane Parrish",
+      "readTime": "۵ دقیقه",
+      "tags": ["مهارت زندگی", "تصمیم‌گیری", "مدل ذهنی", "استراتژی"],
+      "status": "ready",
+      "articlePath": "./articles/007-second-order-thinking.md",
+      "planPath": "./plans/007-second-order-thinking-plan.md"
     }
   ]
 }
